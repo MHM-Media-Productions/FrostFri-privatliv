@@ -8,6 +8,7 @@ FrostFri (tidligere Rimfri) er en danskudviklet app til elbiler fra Renault, Alp
 - Udvikleren modtager ikke dit login, dine bildata eller dine køreture. Appen har ingen egen server.
 - Appen sender dit login og dine kommandoer direkte til bilproducentens tjenester.
 - Køreture og opladninger gemmes på din iPhone.
+- Bruger du appen på Apple Watch, får uret en kopi af dit login til Renault, så det kan bruges uden telefonen.
 - Der er ingen reklamer, ingen statistikværktøjer og ingen sporing.
 
 ## Hvem står bag appen
@@ -15,7 +16,7 @@ Mikkel Heick Mogensen
 mikkel@mhmmedia.dk
 
 ## Oplysninger på din iPhone
-**I Nøglering:** Til Renault gemmes din email og adgangskode til MY Renault. Til Citroën gemmes de adgangsnøgler, du får ved login, og din MyCitroën-PIN, hvis du har sat fjernstyring op. PIN-koden er beskyttet med Face ID eller telefonens kode. Du logger ind på Citroëns egen side, så appen ser ikke din adgangskode til MyCitroën. Oplysningerne kan kun læses på denne iPhone og synkroniseres ikke til dine andre enheder.
+**I Nøglering:** Til Renault gemmes din email og adgangskode til MY Renault. Til Citroën gemmes de adgangsnøgler, du får ved login, og din MyCitroën-PIN, hvis du har sat fjernstyring op. PIN-koden er beskyttet med Face ID eller telefonens kode. Du logger ind på Citroëns egen side, så appen ser ikke din adgangskode til MyCitroën. Oplysningerne kan kun læses på denne iPhone. De synkroniseres ikke til dine andre enheder, bortset fra det, der er nævnt under Apple Watch.
 
 Bruger du *Lås profilen op med telefonen*, gemmes også de nøgler, som din iPhone og bilen kender hinanden på.
 
@@ -31,7 +32,7 @@ Bilens position hentes fra bilproducenten og vises på kortet. For at vise vejre
 Har bilen aldrig sendt en position, kan appen med din tilladelse bruge din iPhones omtrentlige placering til vejret på samme måde. Har du valgt en favorit blandt flere biler, sammenligner appen også din iPhones placering med bilernes for at se, hvilken bil du er ved. Det sker kun på din iPhone, og mens appen er åben. Din iPhones placering gemmes ikke.
 
 ## Lås profilen op med telefonen
-Funktionen er til biler med openR link og er slået fra, til du selv sætter den op. Så bruger appen Bluetooth til at finde bilen og låse din profil på bilens skærm op, også når appen ligger i baggrunden. Det foregår direkte mellem din iPhone og bilen.
+Funktionen er til biler med openR link og er slået fra, til du selv sætter den op. Så bruger appen Bluetooth til at finde bilen og låse din profil på bilens skærm op, også når appen ligger i baggrunden. Det foregår direkte mellem din iPhone og bilen. Har du appen på Apple Watch, kan uret gøre det samme, når telefonen ikke er med.
 
 Kameraet bruges kun til at læse QR-koden på bilens skærm. Koden indeholder bilens stelnummer. Hverken billeder eller koden gemmes eller sendes.
 
@@ -40,7 +41,13 @@ Appen gemmer en teknisk log over parring og oplåsning på din iPhone. Den sende
 ## Låseskærm, widgets, notifikationer og Apple Watch
 Bilens navn, batteri, temperaturer og status kan vises på låseskærmen, i widgets og i notifikationer. Det kan du slå fra i appens og iPhones indstillinger. Notifikationerne laves på din iPhone og sendes ikke gennem en server.
 
-Bruger du appen på Apple Watch, sendes bilernes navn, stelnummer, status, position og vejr fra din iPhone til dit ur og gemmes der. Dit login sendes ikke til uret.
+Bruger du appen på Apple Watch, sendes bilernes navn, stelnummer, status, position og vejr fra din iPhone til dit ur og gemmes der.
+
+Fra version 2.2 kan uret bruges uden telefonen. Derfor sendes også dette fra din iPhone til dit ur:
+- **Til Renault og Alpine:** din email og adgangskode til MY Renault. Uret bruger dem kun til selv at hente bilens status og sende dine kommandoer til Renault, når telefonen ikke er i nærheden.
+- **Til *Lås profilen op med telefonen*:** de nøgler, som din iPhone og bilen kender hinanden på. Uret sender de nyeste nøgler tilbage til telefonen, når det har låst op.
+
+Oplysningerne sendes direkte mellem dine egne enheder gennem Apples forbindelse mellem iPhone og Apple Watch. På uret gemmes adgangskoden og nøglerne i urets Nøglering og kan kun læses på uret. Dit login til Citroën og din PIN sendes ikke til uret.
 
 ## Hvem appen sender oplysninger til
 - **Renault og Renaults loginleverandør (Gigya), hvis du har en Renault eller Alpine:** dit login, bilens stelnummer og de kommandoer, du sender, fx start af opvarmning.
@@ -56,8 +63,9 @@ Under *Alle bildata* kan du selv dele bilens rå data. Det sker kun, når du try
 Nogle af modtagerne kan behandle oplysninger uden for EU/EØS. Se deres egne privatlivspolitikker.
 
 ## Sletning
-- **Log ud i appen** sletter dit login til det bilmærke, du logger ud af, og for Citroën også PIN og fjernstyring. Log ud, før du sletter appen, da oplysninger i Nøglering ellers kan blive liggende på telefonen.
-- **Fjern bilen** under *Lås profilen op med telefonen*, før du sletter appen, og fjern din telefon i bilen. Ellers kan nøglerne blive liggende.
+- **Log ud i appen** sletter dit login til det bilmærke, du logger ud af, og for Citroën også PIN og fjernstyring. Loginet til Renault slettes også på dit Apple Watch, næste gang uret og telefonen har forbindelse.
+- **Fjern bilen** under *Lås profilen op med telefonen* sletter nøglerne på telefonen, og på uret næste gang de har forbindelse. Fjern også din telefon i bilen.
+- **Log ud, og fjern bilen, før du sletter appen.** iPhone og Apple Watch beholder oplysninger i Nøglering, når en app slettes, og appen kan ikke selv slette dem i det øjeblik. Andre udvikleres apps kan ikke læse dem. Fra version 2.2 slettes de, første gang du åbner FrostFri, hvis du henter appen igen.
 - **Slet appen** for at fjerne resten, bl.a. køreture, opladninger, loggen og dine indstillinger. Køreture og opladninger bliver på din iPhone, indtil du sletter appen, også selvom du logger ud.
 - Har du appen på Apple Watch, skal den også slettes dér.
 - Oplysninger hos bilproducenten sletter du ved at kontakte Renault eller Citroën. FrostFri opretter ikke en konto til dig og kan ikke slette din MY Renault- eller MyCitroën-konto.
