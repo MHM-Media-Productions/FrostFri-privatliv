@@ -2,13 +2,13 @@
 
 Senest opdateret: 27. december 2026
 
-FrostFri (tidligere Rimfri) er en danskudviklet app til elbiler fra Renault, Alpine og Citroën. Den er ikke udviklet, godkendt eller sponsoreret af Renault, Alpine, Citroën eller Stellantis.
+FrostFri er en danskudviklet app til elbiler fra Renault, Alpine og Citroën. Den er ikke udviklet, godkendt eller sponsoreret af Renault, Alpine, Citroën eller Stellantis.
 
 ## Kort fortalt
 - Udvikleren modtager ikke dit login, dine bildata eller dine køreture. Appen har ingen egen server.
 - Appen sender dit login og dine kommandoer direkte til bilproducentens tjenester.
 - Køreture og opladninger gemmes på din iPhone.
-- Bruger du appen på Apple Watch, får uret en kopi af dit login til Renault, så det kan bruges uden telefonen.
+- Bruger du appen på Apple Watch, får uret en kopi af dit login til Renault eller en midlertidig adgang til Citroën, så det kan bruges uden telefonen.
 - Der er ingen reklamer, ingen statistikværktøjer og ingen sporing.
 
 ## Hvem står bag appen
@@ -43,11 +43,12 @@ Bilens navn, batteri, temperaturer og status kan vises på låseskærmen, i widg
 
 Bruger du appen på Apple Watch, sendes bilernes navn, stelnummer, status, position og vejr fra din iPhone til dit ur og gemmes der.
 
-Fra version 2.2 kan uret bruges uden telefonen. Derfor sendes også dette fra din iPhone til dit ur:
+Fra version 2.1 kan uret bruges uden telefonen. Derfor sendes også dette fra din iPhone til dit ur:
 - **Til Renault og Alpine:** din email og adgangskode til MY Renault. Uret bruger dem kun til selv at hente bilens status og sende dine kommandoer til Renault, når telefonen ikke er i nærheden.
+- **Til Citroën:** bilens id og en midlertidig adgangsnøgle, der udløber af sig selv. Uret bruger den kun til selv at hente bilens status hos Citroën, når telefonen ikke er i nærheden. Kommandoer til en Citroën sendes altid gennem din iPhone.
 - **Til *Lås profilen op med telefonen*:** de nøgler, som din iPhone og bilen kender hinanden på. Uret sender de nyeste nøgler tilbage til telefonen, når det har låst op.
 
-Oplysningerne sendes direkte mellem dine egne enheder gennem Apples forbindelse mellem iPhone og Apple Watch. På uret gemmes adgangskoden og nøglerne i urets Nøglering og kan kun læses på uret. Dit login til Citroën og din PIN sendes ikke til uret.
+Oplysningerne sendes direkte mellem dine egne enheder gennem Apples forbindelse mellem iPhone og Apple Watch. På uret gemmes adgangskoden og nøglerne i urets Nøglering og kan kun læses på uret. Den nøgle, der fornyer dit login til Citroën, og din PIN sendes ikke til uret.
 
 ## Hvem appen sender oplysninger til
 - **Renault og Renaults loginleverandør (Gigya), hvis du har en Renault eller Alpine:** dit login, bilens stelnummer og de kommandoer, du sender, fx start af opvarmning.
@@ -63,9 +64,9 @@ Under *Alle bildata* kan du selv dele bilens rå data. Det sker kun, når du try
 Nogle af modtagerne kan behandle oplysninger uden for EU/EØS. Se deres egne privatlivspolitikker.
 
 ## Sletning
-- **Log ud i appen** sletter dit login til det bilmærke, du logger ud af, og for Citroën også PIN og fjernstyring. Loginet til Renault slettes også på dit Apple Watch, næste gang uret og telefonen har forbindelse.
+- **Log ud i appen** sletter dit login til det bilmærke, du logger ud af, og for Citroën også PIN og fjernstyring. Loginet til Renault og adgangen til Citroën slettes også på dit Apple Watch, næste gang uret og telefonen har forbindelse.
 - **Fjern bilen** under *Lås profilen op med telefonen* sletter nøglerne på telefonen, og på uret næste gang de har forbindelse. Fjern også din telefon i bilen.
-- **Log ud, og fjern bilen, før du sletter appen.** iPhone og Apple Watch beholder oplysninger i Nøglering, når en app slettes, og appen kan ikke selv slette dem i det øjeblik. Andre udvikleres apps kan ikke læse dem. Fra version 2.2 slettes de, første gang du åbner FrostFri, hvis du henter appen igen.
+- **Log ud, og fjern bilen, før du sletter appen.** iPhone og Apple Watch beholder oplysninger i Nøglering, når en app slettes, og appen kan ikke selv slette dem i det øjeblik. Andre udvikleres apps kan ikke læse dem. Fra version 2.1 slettes de, første gang du åbner FrostFri, hvis du henter appen igen.
 - **Slet appen** for at fjerne resten, bl.a. køreture, opladninger, loggen og dine indstillinger. Køreture og opladninger bliver på din iPhone, indtil du sletter appen, også selvom du logger ud.
 - Har du appen på Apple Watch, skal den også slettes dér.
 - Oplysninger hos bilproducenten sletter du ved at kontakte Renault eller Citroën. FrostFri opretter ikke en konto til dig og kan ikke slette din MY Renault- eller MyCitroën-konto.
