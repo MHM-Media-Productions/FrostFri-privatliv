@@ -1,6 +1,6 @@
 # Privatlivspolitik for FrostFri
 
-Senest opdateret: 27. december 2026
+Senest opdateret: 28. december 2026
 
 FrostFri er en danskudviklet app til elbiler fra Renault, Alpine og Citroën. Den er ikke udviklet, godkendt eller sponsoreret af Renault, Alpine, Citroën eller Stellantis.
 
@@ -20,9 +20,11 @@ mikkel@mhmmedia.dk
 
 Bruger du *Lås profilen op med telefonen*, gemmes også de nøgler, som din iPhone og bilen kender hinanden på.
 
-**I appens indstillinger:** bilernes navn, stelnummer, registreringsnummer, modelkode og konto-id, dine valg (bl.a. din strømpris, dit netselskab, hvornår du kører, og din lader), planlagt og igangværende opvarmning, bilens seneste status og position, de seneste batterimålinger under opladning og en log over de seneste 50 hændelser.
+**I appens indstillinger:** bilernes navn, stelnummer, registreringsnummer, modelkode og konto-id, dine valg (bl.a. din strømpris, din el- og ladeaftale, dit netselskab, hvornår du kører, og din lader), planlagt og igangværende opvarmning, bilens seneste status og position, de seneste batterimålinger under opladning og en log over de seneste 50 hændelser.
 
 **Kørsel og opladning:** Appen gemmer kilometertal, batteriprocent og opladninger, så den kan vise historik og beregne forbrug. Den gemmer også bilens køreture: hvornår de begyndte og sluttede, kilometer, batteriprocent og **hvor bilen var ved start og slut**. For Citroën hentes turene fra bilproducenten. For Renault og Alpine finder appen dem selv ved at gemme, hvor og hvornår den har set bilen holde. Selve ruten kender appen ikke.
+
+Slår du *Strømpris* til og vælger en ladeaftale hos Norlys, finder appen fra version 2.1.1 selv ud af, hvilken ladestander bilen holdt ved, og hvad den kostede. Den henter en offentlig fil med priserne for alle ladestandere i Danmark fra GitHub og sammenligner med bilens sted på din iPhone. Stedet sendes ikke til nogen. GitHub ser kun, at din iPhone henter filen for en dato, og din IP-adresse. Er appen i tvivl, spørger den dig. Dit svar, stedet og prisen gemmes kun på din iPhone.
 
 Oplysningerne i indstillingerne og om kørsel og opladning kan indgå i din egen sikkerhedskopi af telefonen.
 
@@ -56,6 +58,7 @@ Oplysningerne sendes direkte mellem dine egne enheder gennem Apples forbindelse 
 - **Apple:** Kort vises med Apple Kort. Når du åbner en køretur, sendes turens start og slut til Apple for at finde et forslag til vejen og adresserne. Det sker kun for den tur, du åbner. Vælger du rutevejledning, sendes bilens position til Kort-appen. Den afrundede position sendes til Apples vejrtjeneste. Bruger du Genveje eller Siri, gælder Apples egne vilkår.
 - **GitHub:** Appen henter offentlige filer med tekniske nøgler, når du logger ind, og når nøglerne skal fornyes. Dit login og dine bildata sendes ikke med, men GitHub kan se din IP-adresse.
 - **Energinet:** Bruger du strømpriser, henter appen offentlige elpriser og nettariffer. Appen sender kun, om det er Øst- eller Vestdanmark, og hvilke datoer den mangler. Energinet kan se din IP-adresse.
+- **Clever eller Norlys, hvis du har valgt en af deres ladeaftaler:** Fra version 2.1.1 læser appen priserne på selskabets offentlige hjemmeside. Den henter kun siderne hos det selskab, du har valgt. Dit login, dine bildata og dine opladninger sendes ikke med, men selskabet kan se din IP-adresse og hvilke prissider appen henter.
 
 Det er nødvendigt at sende oplysninger til bilproducenten, for at appen kan virke. Bilproducenten er selv ansvarlig for sin behandling, som er beskrevet i dens egen privatlivspolitik.
 
